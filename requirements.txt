@@ -1,0 +1,8 @@
+# 亚马逊竞品月度波动分析 - Streamlit 网页应用依赖
+# 安装命令: pip install -r requirements.txt
+
+streamlit==1.61.1
+plotly==6.9.0
+pandas==3.0.5
+numpy==2.5.2
+openpyxl==3.1.5
